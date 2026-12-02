@@ -1,0 +1,77 @@
+{
+  "app": "BMI Calculator",
+  "appleId": "1467544257",
+  "bundleId": "com.jdr.BMI",
+  "version": "2.1.2",
+  "build": "8",
+  "status": "DRAFT: not entered in App Store Connect. Needs Josiah's OK first.",
+  "builtFrom": "growth/drafts/A2-listing-es-pt-fr.md (python3 -I growth/check_listing.py --build)",
+  "fieldsGoTo": {
+    "appInfoLocalizations": [
+      "name",
+      "subtitle"
+    ],
+    "appStoreVersionLocalizations": [
+      "description",
+      "keywords",
+      "promotionalText",
+      "whatsNew"
+    ]
+  },
+  "localizations": {
+    "es-MX": {
+      "name": "IMC: Índice de Masa Corporal",
+      "subtitle": "Calculadora y control de peso",
+      "keywords": "calcular,estatura,altura,talla,ideal,bajar,báscula,gráfica,registro,salud,obesidad,sobrepeso,kilo",
+      "promotionalText": "Calcula tu IMC en segundos, mira el rango de peso normal para tu altura y sigue tu tendencia. Ahora en español. Sin cuenta: todo se queda en tu dispositivo.",
+      "description": "Calcula tu índice de masa corporal (IMC) en segundos y sigue cómo cambia con el tiempo. Rápida, privada y gratis.\n\nEscribe tu peso y tu altura y obtén tu IMC al instante, con una categoría por colores y una explicación clara de lo que significa. Usa kilos y centímetros, o libras, pies y pulgadas, y elige los puntos de corte que te corresponden: Estándar (OMS/CDC) o Asiático (puntos de acción de la OMS).\n\nLO QUE PUEDES HACER\n• Calcular tu IMC en segundos, con un diseño claro y accesible\n• Ver el rango de peso normal para tu altura, en tus unidades\n• Guardar cada resultado en tu historial y ver tu tendencia en una gráfica de 7 días, 30 días, 90 días, un año o todo, con el cambio desde tu primer registro\n• Ver tu último IMC de un vistazo con los widgets de la pantalla de inicio y de la pantalla bloqueada, y abrir la calculadora desde el centro de control\n• Calcular tu IMC con Siri o desde Spotlight, sin abrir la app\n• Conectar la app Salud para completar tu peso y tu altura automáticamente y, si quieres, guardar ahí tu peso y tu IMC\n• Exportar tu historial como hoja de cálculo (CSV), gratis\n• Usar toda la app en español, incluidos los widgets y Siri\n\nBMI CALCULATOR PRO (OPCIONAL, COMPRA ÚNICA)\n• Resumen para el médico: un PDF claro de tu historial para tu próxima cita, con las fechas que elijas\n• Widget de tendencia con tu IMC de los últimos 90 días\n• Temas de color para la app\n• Sin anuncios\nLa versión gratis muestra un solo anuncio tipo banner, no personalizado. Si solo quieres quitarlo, también hay una compra única para eso. Sin suscripciones. Todo lo demás sigue siendo gratis.\n\nTUS DATOS SE QUEDAN CONTIGO\nTus mediciones se quedan en tu dispositivo. Sin cuenta y sin registro. Tus datos de salud nunca se usan para anuncios.\n\nSOBRE EL IMC\nEl IMC es una herramienta de detección y no es un diagnóstico. Las categorías son solo para adultos. No mide directamente la grasa corporal y puede ser inexacto en deportistas, personas mayores, durante el embarazo y entre distintos grupos étnicos. Esta app es solo informativa y no sustituye el consejo médico profesional. Consulta a un profesional de la salud antes de hacer cambios en tu alimentación o en tu actividad física.",
+      "whatsNew": "BMI Calculator ahora está en español: la calculadora, el historial, los widgets y Siri. Los números se muestran con el formato de tu región. También llega en portugués de Brasil y en francés."
+    },
+    "es-ES": {
+      "name": "Calculadora de IMC y peso",
+      "subtitle": "Tu índice de masa corporal",
+      "keywords": "calcular,altura,ideal,adelgazar,perder,báscula,gráfico,evolución,saludable,obesidad,sobrepeso",
+      "promotionalText": "Calcula tu IMC al momento, consulta el rango de peso normal para tu altura y sigue tu evolución. Ya en español. Sin cuenta: tus datos se quedan en tu dispositivo.",
+      "description": "Calcula tu índice de masa corporal (IMC) al momento y sigue su evolución con el tiempo. Rápida, privada y gratuita.\n\nIntroduce tu peso y tu altura y obtén tu IMC en el acto, con una categoría por colores y una explicación sencilla de lo que significa. Usa kilos y centímetros (o libras, pies y pulgadas, si lo prefieres) y elige los puntos de corte que encajan contigo: Estándar (OMS/CDC) o Asiático (puntos de acción de la OMS).\n\nQUÉ PUEDES HACER\n• Calcular tu IMC en segundos, con un diseño claro y accesible\n• Consultar el rango de peso normal para tu altura, en tus unidades\n• Guardar cada resultado en tu historial y seguir tu evolución en un gráfico de 7 días, 30 días, 90 días, un año o todo, con el cambio desde tu primer registro\n• Echar un vistazo a tu último IMC con los widgets de la pantalla de inicio y de la pantalla bloqueada, y abrir la calculadora desde el centro de control\n• Calcular tu IMC con Siri o desde Spotlight, sin abrir la app\n• Conectar la app Salud para rellenar tu peso y tu altura y, si quieres, guardar allí tu peso y tu IMC\n• Exportar tu historial como hoja de cálculo (CSV), gratis\n• Usar toda la app en español, también los widgets y Siri\n\nBMI CALCULATOR PRO (OPCIONAL, COMPRA ÚNICA)\n• Resumen para el médico: un PDF claro de tu historial para tu próxima cita, con las fechas que elijas\n• Widget de tendencia con tu IMC de los últimos 90 días\n• Temas de color para la app\n• Sin anuncios\nLa versión gratuita muestra un único banner publicitario, no personalizado. Si solo quieres quitarlo, también puedes hacerlo con una compra única. Sin suscripciones. Todo lo demás sigue siendo gratis.\n\nPRIVACIDAD ANTE TODO\nTus mediciones se quedan en tu dispositivo. Sin cuenta y sin registro. Tus datos de salud nunca se usan para publicidad.\n\nSOBRE EL IMC\nEl IMC es una herramienta de detección y no es un diagnóstico. Las categorías son solo para adultos. No mide directamente la grasa corporal y puede ser inexacto en deportistas, personas mayores, durante el embarazo y entre distintos grupos étnicos. Esta app tiene fines informativos y no sustituye el consejo médico profesional. Consulta con un profesional sanitario antes de cambiar tu alimentación o tu actividad física.",
+      "whatsNew": "BMI Calculator ya está en español: la calculadora, el historial, los widgets y Siri. Los decimales llevan coma (22,5). También llega en portugués de Brasil y en francés."
+    },
+    "pt-BR": {
+      "name": "Calculadora IMC: Peso e Altura",
+      "subtitle": "Seu índice de massa corporal",
+      "keywords": "calcular,ideal,emagrecer,balança,controle,evolução,gráfico,saúde,obesidade,sobrepeso,saudável",
+      "promotionalText": "Calcule seu IMC em segundos, veja a faixa de peso normal para sua altura e acompanhe sua evolução no gráfico. Agora em português. Sem conta: tudo fica no seu aparelho.",
+      "description": "Calcule seu Índice de Massa Corporal (IMC) em segundos e acompanhe a evolução ao longo do tempo. Rápido, privado e grátis.\n\nInforme seu peso e sua altura e veja seu IMC na hora, com a categoria em cores e uma explicação simples do que o número significa. Use quilos e centímetros, ou libras, pés e polegadas, e escolha os pontos de corte: Padrão (OMS/CDC) ou Asiático (pontos de ação da OMS).\n\nO QUE VOCÊ PODE FAZER\n• Calcular seu IMC em segundos, com um visual claro e acessível\n• Ver a faixa de peso normal para a sua altura, nas suas unidades\n• Salvar cada resultado no histórico e acompanhar sua evolução no gráfico de 7 dias, 30 dias, 90 dias, 1 ano ou tudo, com a variação desde o primeiro registro\n• Ver seu IMC mais recente num relance com os widgets da Tela de Início e da Tela Bloqueada, e abrir a calculadora pela Central de Controle\n• Calcular o IMC com a Siri ou pelo Spotlight, sem abrir o app\n• Conectar o app Saúde para preencher seu peso e sua altura e, se quiser, salvar lá seu peso e seu IMC\n• Exportar seu histórico como planilha (CSV), de graça\n• Usar o app inteiro em português, inclusive os widgets e a Siri\n\nBMI CALCULATOR PRO (OPCIONAL, COMPRA ÚNICA)\n• Resumo para o médico: um PDF organizado do seu histórico para a sua próxima consulta, com as datas que você escolher\n• Widget de tendência com seu IMC dos últimos 90 dias\n• Temas de cores para o app\n• Sem anúncios\nA versão grátis mostra um único banner de anúncio, não personalizado. Se você só quer tirar o anúncio, também existe uma compra única só para isso. Sem assinatura. Todo o resto continua grátis.\n\nSEUS DADOS FICAM COM VOCÊ\nSuas medições ficam no seu aparelho. Sem conta e sem cadastro. Seus dados de saúde nunca são usados para anúncios.\n\nSOBRE O IMC\nO IMC é uma ferramenta de triagem e não é um diagnóstico. As categorias valem apenas para adultos. Ele não mede diretamente a gordura corporal e pode ser impreciso para atletas, pessoas idosas, durante a gravidez e entre diferentes grupos étnicos. Este app é apenas informativo e não substitui a orientação médica profissional. Consulte um profissional de saúde antes de mudar sua alimentação ou sua atividade física.",
+      "whatsNew": "O BMI Calculator agora está em português: calculadora, histórico, widgets e Siri. Os números usam vírgula decimal (22,5). O app também chega em espanhol e em francês."
+    },
+    "fr-FR": {
+      "name": "Calcul IMC : poids et taille",
+      "subtitle": "Indice de masse corporelle",
+      "keywords": "calculer,calculatrice,idéal,suivi,courbe,maigrir,perdre,balance,santé,obésité,surpoids,kilo",
+      "promotionalText": "Calculez votre IMC, voyez la fourchette de poids normal pour votre taille et suivez votre courbe. Désormais en français. Sans compte : tout reste sur votre appareil.",
+      "description": "Calculez votre indice de masse corporelle (IMC) en quelques secondes et suivez son évolution dans le temps. Rapide, privée et gratuite.\n\nSaisissez votre poids et votre taille : votre IMC s'affiche aussitôt, avec une catégorie en couleur et une explication claire de ce que le chiffre signifie. Utilisez les kilos et les centimètres, ou les livres, pieds et pouces, et choisissez vos seuils : Standard (OMS/CDC) ou Asiatique (seuils d'action de l'OMS).\n\nCE QUE VOUS POUVEZ FAIRE\n• Calculer votre IMC en quelques secondes, avec une interface claire et accessible\n• Voir la fourchette de poids normal pour votre taille, dans vos unités\n• Enregistrer chaque résultat dans votre historique et suivre votre courbe sur 7 jours, 30 jours, 90 jours, 1 an ou tout l'historique, avec la variation depuis votre premier relevé\n• Voir votre dernier IMC d'un coup d'œil grâce aux widgets de l'écran d'accueil et de l'écran verrouillé, et ouvrir le calcul depuis le centre de contrôle\n• Calculer votre IMC avec Siri ou depuis Spotlight, sans ouvrir l'app\n• Connecter l'app Santé pour préremplir votre poids et votre taille et, si vous le souhaitez, y enregistrer votre poids et votre IMC\n• Exporter votre historique sous forme de tableur (CSV), gratuitement\n• Utiliser toute l'app en français, widgets et Siri compris\n\nBMI CALCULATOR PRO (FACULTATIF, ACHAT UNIQUE)\n• Résumé pour votre médecin : un PDF clair de votre historique pour votre prochain rendez-vous, sur les dates de votre choix\n• Widget de tendance avec votre IMC des 90 derniers jours\n• Thèmes de couleur pour l'app\n• Aucune publicité\nLa version gratuite affiche une seule bannière publicitaire, non personnalisée. Si vous voulez seulement la retirer, un achat unique existe aussi. Sans abonnement. Tout le reste est gratuit.\n\nVOS DONNÉES RESTENT CHEZ VOUS\nVos mesures restent sur votre appareil. Pas de compte, pas d'inscription. Vos données de santé ne servent jamais à la publicité.\n\nÀ PROPOS DE L'IMC\nL'IMC est un outil de dépistage : ce n'est pas un diagnostic. Les catégories s'appliquent uniquement aux adultes. L'IMC ne mesure pas directement la masse grasse et peut être imprécis chez les sportifs, les personnes âgées, pendant la grossesse et selon les origines ethniques. Cette app est fournie à titre informatif et ne remplace pas un avis médical professionnel. Consultez un professionnel de santé avant de modifier votre alimentation ou votre activité physique.",
+      "whatsNew": "BMI Calculator parle désormais français : calcul, historique, widgets et Siri. Les nombres s'affichent avec une virgule décimale (22,5). L'app arrive aussi en espagnol et en portugais du Brésil."
+    },
+    "en-GB": {
+      "keywords": "stone,pound,body,mass,loss,height,ideal,obesity,overweight,scale,diary,centimetre,widget,asian",
+      "whatsNew": "BMI Calculator now speaks Spanish, Brazilian Portuguese and French, including the widgets and Siri. Numbers follow your region's format, and a few English labels read better (no more \"1 entries\")."
+    },
+    "en-AU": {
+      "keywords": "kilo,kg,metric,fitness,graph,history,progress,monitor,lose,adult,wellbeing,log,record,measure,health",
+      "whatsNew": "BMI Calculator now speaks Spanish, Brazilian Portuguese and French, including the widgets and Siri. Numbers follow your region's format, and a few English labels read better (no more \"1 entries\")."
+    },
+    "en-CA": {
+      "keywords": "body,mass,loss,height,ideal,pound,kg,feet,obesity,overweight,metric,imperial,scale,health,widget",
+      "whatsNew": "BMI Calculator now speaks Spanish, Brazilian Portuguese and French, including the widgets and Siri. Numbers follow your region's format, and a few English labels read better (no more \"1 entries\")."
+    },
+    "en-US": {
+      "whatsNew": "BMI Calculator now speaks Spanish, Brazilian Portuguese and French, including the widgets and Siri. Numbers follow your region's format, and a few English labels read better (no more \"1 entries\")."
+    }
+  },
+  "notes": {
+    "es-MX, es-ES, pt-BR, fr-FR": "New localizations: create each with all six fields. Copy privacyPolicyUrl, supportUrl and marketingUrl from en-US.",
+    "en-GB, en-AU, en-CA": "Only keywords and whatsNew change. If a localization doesn't exist yet, create it with the en-US name, subtitle, description and promotional text, then these keywords.",
+    "en-US": "Only whatsNew changes.",
+    "fr-FR": "The space before : ; ? ! is a no-break space (U+00A0), as in the app. Paste it as is.",
+    "keywords": "Each keywords value is at most 100 bytes in UTF-8."
+  }
+}

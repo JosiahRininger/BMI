@@ -31,6 +31,11 @@
 //  -app.lastWeightKilograms "<real>70</real>" -app.lastHeightMeters "<real>1.75</real>"
 //  (the body keys need the plist form: a bare number arrives as a string).
 //
+//  Language and region come from the system's own launch arguments, so the same
+//  flags capture every localization with no harness code involved:
+//  -AppleLanguages "(es-MX)" -AppleLocale es_MX   (or es-ES, pt-BR, fr-FR, en-US).
+//  Screenshots/appstore/capture_localized.sh runs the App Store set this way.
+//
 
 #if DEBUG
 import Foundation
